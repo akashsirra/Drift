@@ -36,7 +36,7 @@ npm install
 npm run dev
 ```
 
-Then open `http://localhost:3000`.
+Then open `http://127.0.0.1:3000` on the same device. Both `npm run dev` and `npm start` listen on this IPv4 loopback address only; `npm start` requires an existing `npm run build`. This only changes local scripts, not the separate Cloudflare build.
 
 Keep Termux/Next.js running while you use Drift. Local FFmpeg is used for HLS-to-MP4 conversion.
 
